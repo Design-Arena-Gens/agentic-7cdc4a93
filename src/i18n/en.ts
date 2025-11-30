@@ -1,0 +1,46 @@
+export const en = {
+  appName: "Municipal Projects Management",
+  nav: {
+    dashboard: "Dashboard",
+    projects: "Projects",
+    addProject: "Add Project",
+    language: "Language",
+  },
+  kpis: {
+    totalProjects: "Total Projects",
+    activeProjects: "Active",
+    completedProjects: "Completed",
+    averageProgress: "Average Progress",
+  },
+  dashboard: {
+    title: "Overview",
+    noData: "No data available",
+    progressByStatus: "Progress by Status",
+  },
+  projects: {
+    title: "Projects",
+    name: "Project Name",
+    description: "Description",
+    budget: "Budget",
+    startDate: "Start Date",
+    endDate: "End Date",
+    status: "Status",
+    progress: "Progress",
+    actions: "Actions",
+    create: "Create Project",
+    update: "Update Project",
+    save: "Save",
+    cancel: "Cancel",
+    edit: "Edit",
+    delete: "Delete",
+    empty: "No projects found",
+    statuses: {
+      planned: "Planned",
+      active: "Active",
+      delayed: "Delayed",
+      completed: "Completed",
+      cancelled: "Cancelled",
+    },
+  },
+} as const;
+
